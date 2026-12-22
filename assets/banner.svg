@@ -1,24 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080b18"/><stop offset=".55" stop-color="#17102e"/><stop offset="1" stop-color="#071c2a"/></linearGradient>
- <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#a78bfa" stroke-opacity=".08"/></pattern>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090d13"/><stop offset=".58" stop-color="#111923"/><stop offset="1" stop-color="#101b20"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7ff72"/><stop offset=".52" stop-color="#9de8c7"/><stop offset="1" stop-color="#7bd7e8"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#baff70" stop-opacity=".18"/><stop offset="1" stop-color="#baff70" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d5e3dd" opacity=".13"/></pattern>
 </defs>
-<rect width="1200" height="360" rx="26" fill="url(#bg)"/><rect width="1200" height="360" rx="26" fill="url(#grid)"/>
-<circle cx="1010" cy="80" r="170" fill="#7c3aed" opacity=".12"/><circle cx="1060" cy="260" r="130" fill="#06b6d4" opacity=".10"/>
-<g fill="none" stroke="url(#line)" opacity=".7"><path d="M0 292 C220 210 310 350 520 270S850 190 1200 260" stroke-width="2"/><path d="M0 312 C220 230 310 370 520 290S850 210 1200 280" stroke-width="1"/></g>
-<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
- <text x="76" y="90" fill="#a5b4fc" font-size="17" letter-spacing="5">PORTFOLIO / GITHUB PROFILE</text>
- <text x="72" y="177" fill="#f8fafc" font-size="66" font-weight="800" letter-spacing="-3">AADI<tspan fill="#a78bfa">.</tspan></text>
- <text x="76" y="222" fill="#c4b5fd" font-size="22" letter-spacing="2">SOFTWARE DEVELOPER · BUILDER</text>
- <text x="78" y="278" fill="#94a3b8" font-size="16">Bots, web experiences &amp; cloud deployments.</text>
- <g transform="translate(865 112)" filter="url(#glow)">
-  <rect x="0" y="0" width="245" height="140" rx="15" fill="#0b1020" stroke="#8b5cf6" stroke-opacity=".8"/>
-  <circle cx="20" cy="20" r="4" fill="#fb7185"/><circle cx="35" cy="20" r="4" fill="#fbbf24"/><circle cx="50" cy="20" r="4" fill="#34d399"/>
-  <text x="22" y="58" fill="#67e8f9" font-size="14">$</text><text x="40" y="58" fill="#e2e8f0" font-size="14">building ideas</text>
-  <text x="22" y="88" fill="#a78bfa" font-size="14">deploy()</text><text x="22" y="115" fill="#64748b" font-size="12">// ship. learn. repeat.</text>
- </g>
+<rect width="1200" height="390" rx="24" fill="url(#base)"/>
+<rect width="1200" height="390" rx="24" fill="url(#dots)"/>
+<circle cx="950" cy="190" r="300" fill="url(#halo)"/>
+<path d="M0 330 C260 285 400 385 650 326 S980 265 1200 312" fill="none" stroke="#d7ff72" stroke-opacity=".13"/>
+<path d="M0 347 C260 302 400 402 650 343 S980 282 1200 329" fill="none" stroke="#8edfc9" stroke-opacity=".1"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="76" y="72" fill="#a9b8b1" font-size="14" letter-spacing="5">INDEPENDENT DEVELOPER  /  INDIA</text>
+ <text x="70" y="190" fill="#f2f5ef" font-size="100" font-weight="750" letter-spacing="-7">AADI</text>
+ <rect x="76" y="220" width="54" height="4" rx="2" fill="url(#accent)"/>
+ <text x="76" y="270" fill="#d7ff72" font-size="20" font-weight="600" letter-spacing="2">SOFTWARE · AUTOMATION · WEB</text>
+ <text x="76" y="311" fill="#a7b5af" font-size="17" letter-spacing=".4">Building useful products, bots and digital experiences.</text>
 </g>
-<rect x="1" y="1" width="1198" height="358" rx="25" fill="none" stroke="url(#line)" stroke-opacity=".55"/>
+<g transform="translate(885 194)">
+ <circle r="132" fill="none" stroke="#d7ff72" stroke-opacity=".18" stroke-width="1"/>
+ <circle r="105" fill="none" stroke="#a5e9d1" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="2 9"/>
+ <circle r="78" fill="#151f25" stroke="url(#accent)" stroke-width="2"/>
+ <path d="M-43 32V-34L0 9L43-34V32" fill="none" stroke="#eff6ed" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+ <circle cx="112" cy="-76" r="7" fill="#d7ff72"/>
+ <circle cx="-120" cy="48" r="4" fill="#8edfc9"/>
+ <path d="M-170 0H-138M138 0H170M0-170V-138M0 138V170" stroke="#d7ff72" stroke-opacity=".4"/>
+</g>
+<rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="#a6d8c5" stroke-opacity=".24"/>
 </svg>

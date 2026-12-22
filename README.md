@@ -4,7 +4,7 @@
   <p>
     <a href="https://github.com/aadiuuuu-spec?tab=followers"><img src="https://img.shields.io/github/followers/aadiuuuu-spec?style=flat-square&label=FOLLOWERS&color=d7ff72&labelColor=111923" alt="GitHub followers"></a>
     <a href="https://komarev.com/ghpvc/?username=aadiuuuu-spec"><img src="https://komarev.com/ghpvc/?username=aadiuuuu-spec&style=flat-square&label=PROFILE%20VIEWS&color=8edfc9&labelColor=111923" alt="Profile views"></a>
-    <a href="https://github.com/aadiuuuu-spec?tab=repositories"><img src="https://img.shields.io/badge/OPEN_SOURCE-探索-d7ff72?style=flat-square&labelColor=111923" alt="Open source"></a>
+    <a href="https://github.com/aadiuuuu-spec?tab=repositories"><img src="https://img.shields.io/badge/OPEN_SOURCE-PUBLIC-d7ff72?style=flat-square&labelColor=111923" alt="Open source"></a>
   </p>
 </div>
 
@@ -23,10 +23,9 @@
 ### SELECTED PROJECTS
 
 <div align="center">
-  <a href="https://github.com/aadiuuuu-spec/aadi-ai-chatbot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aadiuuuu-spec&repo=aadi-ai-chatbot&theme=transparent&hide_border=true&bg_color=0D141A&title_color=D7FF72&icon_color=8EDFC9&text_color=C5D0CA" alt="SAM Telegram AI chatbot"></a>
   <a href="https://github.com/aadiuuuu-spec/zeborax-music-bot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aadiuuuu-spec&repo=zeborax-music-bot&theme=transparent&hide_border=true&bg_color=0D141A&title_color=D7FF72&icon_color=8EDFC9&text_color=C5D0CA" alt="Zevora music bot"></a>
-  <a href="https://github.com/aadiuuuu-spec/aadi-x-bots"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aadiuuuu-spec&repo=aadi-x-bots&theme=transparent&hide_border=true&bg_color=0D141A&title_color=D7FF72&icon_color=8EDFC9&text_color=C5D0CA" alt="Aadi X Bots directory"></a>
-  <a href="https://github.com/aadiuuuu-spec/tg-session-generator"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aadiuuuu-spec&repo=tg-session-generator&theme=transparent&hide_border=true&bg_color=0D141A&title_color=D7FF72&icon_color=8EDFC9&text_color=C5D0CA" alt="Telegram session generator"></a>
+  <a href="https://github.com/aadiuuuu-spec/Zeboraxmusic"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aadiuuuu-spec&repo=Zeboraxmusic&theme=transparent&hide_border=true&bg_color=0D141A&title_color=D7FF72&icon_color=8EDFC9&text_color=C5D0CA" alt="Zeborax music project"></a>
+  <a href="https://github.com/aadiuuuu-spec/Aadi-Hosting-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aadiuuuu-spec&repo=Aadi-Hosting-&theme=transparent&hide_border=true&bg_color=0D141A&title_color=D7FF72&icon_color=8EDFC9&text_color=C5D0CA" alt="Aadi Hosting"></a>
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="">

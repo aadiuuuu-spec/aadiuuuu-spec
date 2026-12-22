@@ -1,30 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
 <defs>
- <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090d13"/><stop offset=".58" stop-color="#111923"/><stop offset="1" stop-color="#101b20"/></linearGradient>
- <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7ff72"/><stop offset=".52" stop-color="#9de8c7"/><stop offset="1" stop-color="#7bd7e8"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#baff70" stop-opacity=".18"/><stop offset="1" stop-color="#baff70" stop-opacity="0"/></radialGradient>
- <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d5e3dd" opacity=".13"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090e12"/><stop offset=".55" stop-color="#111b20"/><stop offset="1" stop-color="#18241f"/></linearGradient>
+ <linearGradient id="acid" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3ff86"/><stop offset="1" stop-color="#72d9c0"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#caff70" stop-opacity=".17"/><stop offset="1" stop-color="#caff70" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e6dc" stroke-opacity=".055"/></pattern>
 </defs>
-<rect width="1200" height="390" rx="24" fill="url(#base)"/>
-<rect width="1200" height="390" rx="24" fill="url(#dots)"/>
-<circle cx="950" cy="190" r="300" fill="url(#halo)"/>
-<path d="M0 330 C260 285 400 385 650 326 S980 265 1200 312" fill="none" stroke="#d7ff72" stroke-opacity=".13"/>
-<path d="M0 347 C260 302 400 402 650 343 S980 282 1200 329" fill="none" stroke="#8edfc9" stroke-opacity=".1"/>
+<rect width="1200" height="420" rx="26" fill="url(#bg)"/><rect width="1200" height="420" rx="26" fill="url(#grid)"/>
+<circle cx="930" cy="185" r="330" fill="url(#light)"/>
+<path d="M0 365C250 300 410 420 660 352S1000 300 1200 345" fill="none" stroke="#caff70" stroke-opacity=".15"/>
+<path d="M0 383C250 318 410 438 660 370S1000 318 1200 363" fill="none" stroke="#72d9c0" stroke-opacity=".1"/>
 <g font-family="Inter,Segoe UI,Arial,sans-serif">
- <text x="76" y="72" fill="#a9b8b1" font-size="14" letter-spacing="5">INDEPENDENT DEVELOPER  /  INDIA</text>
- <text x="70" y="190" fill="#f2f5ef" font-size="100" font-weight="750" letter-spacing="-7">AADI</text>
- <rect x="76" y="220" width="54" height="4" rx="2" fill="url(#accent)"/>
- <text x="76" y="270" fill="#d7ff72" font-size="20" font-weight="600" letter-spacing="2">SOFTWARE · AUTOMATION · WEB</text>
- <text x="76" y="311" fill="#a7b5af" font-size="17" letter-spacing=".4">Building useful products, bots and digital experiences.</text>
+ <text x="78" y="78" fill="#91a39a" font-size="13" letter-spacing="5">PORTFOLIO  /  2026</text>
+ <text x="70" y="205" fill="#f2f5ef" font-size="116" font-weight="760" letter-spacing="-9">AADI</text>
+ <rect x="80" y="231" width="58" height="4" rx="2" fill="url(#acid)"/>
+ <text x="80" y="282" fill="#d7ff86" font-size="19" font-weight="650" letter-spacing="3">DEVELOPER &amp; DIGITAL BUILDER</text>
+ <text x="80" y="324" fill="#aab8b0" font-size="17">Crafting bots, automation and web products.</text>
+ <text x="80" y="365" fill="#64776d" font-size="12" letter-spacing="2">PYTHON  ·  JAVASCRIPT  ·  CLOUD</text>
 </g>
-<g transform="translate(885 194)">
- <circle r="132" fill="none" stroke="#d7ff72" stroke-opacity=".18" stroke-width="1"/>
- <circle r="105" fill="none" stroke="#a5e9d1" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="2 9"/>
- <circle r="78" fill="#151f25" stroke="url(#accent)" stroke-width="2"/>
- <path d="M-43 32V-34L0 9L43-34V32" fill="none" stroke="#eff6ed" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
- <circle cx="112" cy="-76" r="7" fill="#d7ff72"/>
- <circle cx="-120" cy="48" r="4" fill="#8edfc9"/>
- <path d="M-170 0H-138M138 0H170M0-170V-138M0 138V170" stroke="#d7ff72" stroke-opacity=".4"/>
+<g transform="translate(910 208)">
+ <circle r="148" fill="none" stroke="#caff70" stroke-opacity=".13"/>
+ <circle r="119" fill="none" stroke="#8edfc9" stroke-opacity=".26" stroke-dasharray="2 10"/>
+ <circle r="87" fill="#121d20" stroke="url(#acid)" stroke-width="1.5"/>
+ <path d="M-48 32V-35L0 12L48-35V32" fill="none" stroke="#e8f2e9" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
+ <path d="M-185 0H-150M150 0H185M0-185V-150M0 150V185" stroke="#d7ff86" stroke-opacity=".45"/>
+ <circle cx="128" cy="-104" r="6" fill="#d7ff86"/><circle cx="-138" cy="75" r="4" fill="#72d9c0"/>
 </g>
-<rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="#a6d8c5" stroke-opacity=".24"/>
+<rect x="1" y="1" width="1198" height="418" rx="25" fill="none" stroke="#9acbb7" stroke-opacity=".22"/>
 </svg>

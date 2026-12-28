@@ -1,29 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
 <defs>
  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090e12"/><stop offset=".55" stop-color="#111b20"/><stop offset="1" stop-color="#18241f"/></linearGradient>
- <linearGradient id="acid" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3ff86"/><stop offset="1" stop-color="#72d9c0"/></linearGradient>
- <radialGradient id="light"><stop stop-color="#caff70" stop-opacity=".17"/><stop offset="1" stop-color="#caff70" stop-opacity="0"/></radialGradient>
+ <linearGradient id="acid"><stop stop-color="#e3ff86"/><stop offset="1" stop-color="#72d9c0"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#caff70" stop-opacity=".23"/><stop offset="1" stop-color="#caff70" stop-opacity="0"/></radialGradient>
  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7e6dc" stroke-opacity=".055"/></pattern>
 </defs>
 <rect width="1200" height="420" rx="26" fill="url(#bg)"/><rect width="1200" height="420" rx="26" fill="url(#grid)"/>
-<circle cx="930" cy="185" r="330" fill="url(#light)"/>
-<path d="M0 365C250 300 410 420 660 352S1000 300 1200 345" fill="none" stroke="#caff70" stroke-opacity=".15"/>
-<path d="M0 383C250 318 410 438 660 370S1000 318 1200 363" fill="none" stroke="#72d9c0" stroke-opacity=".1"/>
+<circle cx="930" cy="185" r="330" fill="url(#light)"><animate attributeName="opacity" values=".45;1;.45" dur="5s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke-linecap="round">
+ <path d="M0 365C250 300 410 420 660 352S1000 300 1200 345" stroke="#caff70" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".08;.35;.08" dur="4s" repeatCount="indefinite"/></path>
+ <path d="M0 383C250 318 410 438 660 370S1000 318 1200 363" stroke="#72d9c0" stroke-opacity=".15"><animate attributeName="stroke-opacity" values=".05;.25;.05" dur="5s" repeatCount="indefinite"/></path>
+</g>
 <g font-family="Inter,Segoe UI,Arial,sans-serif">
- <text x="78" y="78" fill="#91a39a" font-size="13" letter-spacing="5">PORTFOLIO  /  2026</text>
+ <text x="78" y="78" fill="#91a39a" font-size="13" letter-spacing="5">PORTFOLIO / 2026</text>
  <text x="70" y="205" fill="#f2f5ef" font-size="116" font-weight="760" letter-spacing="-9">AADI</text>
- <rect x="80" y="231" width="58" height="4" rx="2" fill="url(#acid)"/>
+ <rect x="80" y="231" width="58" height="4" rx="2" fill="url(#acid)"><animate attributeName="width" values="25;90;25" dur="3s" repeatCount="indefinite"/></rect>
  <text x="80" y="282" fill="#d7ff86" font-size="19" font-weight="650" letter-spacing="3">DEVELOPER &amp; DIGITAL BUILDER</text>
  <text x="80" y="324" fill="#aab8b0" font-size="17">Crafting bots, automation and web products.</text>
- <text x="80" y="365" fill="#64776d" font-size="12" letter-spacing="2">PYTHON  ·  JAVASCRIPT  ·  CLOUD</text>
+ <text x="80" y="365" fill="#64776d" font-size="12" letter-spacing="2">PYTHON · JAVASCRIPT · CLOUD</text>
 </g>
 <g transform="translate(910 208)">
  <circle r="148" fill="none" stroke="#caff70" stroke-opacity=".13"/>
- <circle r="119" fill="none" stroke="#8edfc9" stroke-opacity=".26" stroke-dasharray="2 10"/>
+ <circle r="119" fill="none" stroke="#8edfc9" stroke-opacity=".35" stroke-dasharray="2 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/></circle>
  <circle r="87" fill="#121d20" stroke="url(#acid)" stroke-width="1.5"/>
  <path d="M-48 32V-35L0 12L48-35V32" fill="none" stroke="#e8f2e9" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
  <path d="M-185 0H-150M150 0H185M0-185V-150M0 150V185" stroke="#d7ff86" stroke-opacity=".45"/>
- <circle cx="128" cy="-104" r="6" fill="#d7ff86"/><circle cx="-138" cy="75" r="4" fill="#72d9c0"/>
+ <circle cx="128" cy="-104" r="6" fill="#d7ff86"><animate attributeName="r" values="4;9;4" dur="2.2s" repeatCount="indefinite"/></circle>
+ <circle cx="-138" cy="75" r="4" fill="#72d9c0"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+ <circle r="163" fill="none" stroke="#72d9c0" stroke-opacity=".28" stroke-dasharray="1 35"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="36s" repeatCount="indefinite"/></circle>
 </g>
 <rect x="1" y="1" width="1198" height="418" rx="25" fill="none" stroke="#9acbb7" stroke-opacity=".22"/>
 </svg>
